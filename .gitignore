@@ -1,0 +1,37 @@
+# Gizli yerel ayarlar ve kimlik bilgileri
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Python ve sanal ortam dosyalari
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# IDE / isletim sistemi dosyalari
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Makine ogrenmesi egitim ciktilari ve agirliklar
+lora_berturk_sentiment/saved_model/
+lora_berturk_sentiment/training_outputs/
+lora_berturk_sentiment/results/*.csv
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.onnx
+
+# Yerel kopya / gecici calisma alani
+Türkçe duygu analziz/
